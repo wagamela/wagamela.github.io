@@ -35,28 +35,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 <style>
   .timeline {
     margin: 0;
-    padding: 0 0 0 20px;
+    padding: 0;
     list-style: none;
-    border-left: 2px dotted var(--border);
-  }
-
-  li {
-    position: relative;
   }
 
   li + li {
     margin-top: 28px;
-  }
-
-  /* Square marker sitting on the dotted line */
-  li::before {
-    content: "";
-    position: absolute;
-    top: 8px;
-    left: -26px;
-    width: 10px;
-    height: 10px;
-    background: var(--accent);
   }
 
   /* Logo tile on the left, details on the right; stacked on phones. */

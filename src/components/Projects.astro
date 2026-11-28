@@ -43,13 +43,11 @@ const groups: { title: string; items: Project[] }[] = [
   .group-title {
     margin: 0 0 12px;
     font-weight: 400;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
   }
 
   .list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 12px;
     margin: 0;
     padding: 0;
@@ -87,15 +85,16 @@ const groups: { title: string; items: Project[] }[] = [
     bottom: 6px;
   }
 
-  .card:hover,
+  /* Only cards with a link react: the whole card is the click target. */
+  .card:has(a):hover,
   .card:focus-within {
     border-color: var(--accent);
     background: var(--surface);
     box-shadow: var(--shadow-lift);
     transform: translateY(-2px);
   }
-  .card:hover::before,
-  .card:hover::after,
+  .card:has(a):hover::before,
+  .card:has(a):hover::after,
   .card:focus-within::before,
   .card:focus-within::after {
     transform: scale(1);
@@ -140,13 +139,5 @@ const groups: { title: string; items: Project[] }[] = [
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-  }
-
-  .img {
-    repeat: repeat;
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: var(--radius);
   }
 </style>

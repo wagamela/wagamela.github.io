@@ -111,13 +111,14 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     bottom: 6px;
   }
 
-  .frame:hover,
+  /* The frame itself isn't clickable, so it only lights up for its link. */
+  .frame:has(.link:hover),
   .frame:has(:focus-visible) {
     border-color: var(--accent);
     box-shadow: var(--shadow-lift);
   }
-  .frame:hover::before,
-  .frame:hover::after,
+  .frame:has(.link:hover)::before,
+  .frame:has(.link:hover)::after,
   .frame:has(:focus-visible)::before,
   .frame:has(:focus-visible)::after {
     transform: scale(1);
