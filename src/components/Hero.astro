@@ -13,7 +13,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     <p class="tagline">{profile.tagline}</p>
     <p class="mono status">
       <span class="dot" aria-hidden="true"></span>
-      {profile.status} · {profile.location}
+      {profile.status}, {profile.location}
     </p>
   </div>
 </section>
@@ -101,15 +101,17 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
   .status {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
     margin: 0;
   }
 
   /* Blinking pixel, like a terminal cursor */
   .dot {
+    flex-shrink: 0;
     width: 8px;
     height: 8px;
+    margin-top: 0.55em; /* centered on the first line when the status wraps */
     background: var(--accent);
     animation: blink 1.2s steps(1, end) 4; /* blinks a few times, then rests */
   }

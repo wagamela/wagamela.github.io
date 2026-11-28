@@ -164,7 +164,6 @@ body::after {
 .section {
   padding-top: 40px;
   padding-bottom: 40px;
-  border-top: 1px dashed var(--border);
 }
 
 /* Pixel-font section title with a little square bullet */

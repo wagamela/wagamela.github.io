@@ -54,7 +54,7 @@ export const experience: Experience[] = [
     role: "Software Development Intern",
     period: "Apr - July 2026 · 3 months",
     description:
-      "Three-months internship via Erasmus+ project. My first experience in a professional development environment.",
+      "A three-month internship through an Erasmus+ project. My first experience in a professional development environment.",
   },
 ];
 
@@ -78,7 +78,7 @@ export const projects: Project[] = [
     status: "current",
     image: "projects/orbit2048.png",
     details: [
-      "Orbit2048 is a mobile puzzle game that puts the classic 2048 into orbit. Players spin three rotating rings around a central vault: tiles fall inward, equal tiles merge, and anything that passes the gold gate grows the vault toward 2048. Besides Classic, the game has a daily end-game puzzle, a relaxed Zen mode, daily streaks and a player profile. I designed and developed it solo in Unity, with a calm, tactile style built on soft 3D tiles and a starry night palette.",
+      "With each spin, tiles fall inward, equal tiles merge, and anything that passes the gold gate grows the vault toward 2048. Besides Classic, the game has a daily end-game puzzle, a relaxed Zen mode, daily streaks and a player profile. I designed and developed it solo in Unity, with a calm, tactile style built on soft 3D tiles and a starry night palette.",
     ],
   },
   {
@@ -95,7 +95,7 @@ export const projects: Project[] = [
   {
     name: "Who's With Me",
     description:
-      "Who's With Me is a desktop game that developed with Unity for Egitijam26.",
+      "Who's With Me is a desktop game developed with Unity for Egitijam26.",
     tags: ["Unity", "C#", "Game Development"],
     href: "https://wagamela.itch.io/whos-with-me",
     status: "past",
@@ -103,32 +103,33 @@ export const projects: Project[] = [
     imageAlt:
       "A blue and a red character facing each other under a green swirling portal",
     details: [
-      "Who's With Me is a game that players are trying to control two different characters that are in the same universe but not in the same reality.",
+      "Who's With Me is a game where players try to control two different characters that are in the same universe but not in the same reality.",
     ],
   },
   {
     name: "Teknofest Efficiency Challenge 2025 - AKS",
     description:
-      "I have participated in the Teknofest Efficiency Challenge 2025 as part of the Bolat team with the responsibilty of developing the AKS (Vehicle Control System) software.", // TODO
+      "I have participated in the Teknofest Efficiency Challenge 2025 as part of the Bolat team with the responsibility of developing the AKS (Vehicle Control System) software.", // TODO
     tags: ["Electronics", "Software Development", "Embedded Systems"],
     status: "past",
     image: "projects/aks.png",
     details: [
-      "I contributed my team as the responsible developer for the AKS (Vehicle Control System) software. AKS is basically a embedded system for measuring various data from vehicle and manage the control of the vehicle. I developed the software using C++ and Arduino IDE. I also designed display for the vehicle with Nextion.",
+      "I contributed to my team as the developer responsible for the AKS (Vehicle Control System) software. AKS is basically an embedded system for measuring various data from the vehicle and managing its control. I developed the software using C++ and Arduino IDE. I also designed the display for the vehicle with Nextion.",
     ],
   },
 ];
 
 // Extra sections on the About page, below the short bio. Each string in "paragraphs" is its own paragraph.
+// Hidden until written: uncomment a section and replace its placeholder text to show it.
 export const aboutSections: { title: string; paragraphs: string[] }[] = [
-  {
-    title: "How I got into coding", // TODO
-    paragraphs: ["Your story here."], // TODO
-  },
-  {
-    title: "What I'm learning now", // TODO
-    paragraphs: ["Tools, languages or topics you're working through."], // TODO
-  },
+  // {
+  //   title: "How I got into coding",
+  //   paragraphs: ["Your story here."], // TODO
+  // },
+  // {
+  //   title: "What I'm learning now",
+  //   paragraphs: ["Tools, languages or topics you're working through."], // TODO
+  // },
 ];
 
 export const interests: string[] = [

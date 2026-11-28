@@ -6,7 +6,7 @@ const built = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", ye
 
 <footer class="container footer mono">
   <span>© {new Date().getFullYear()} {profile.name}</span>
-  <span>Hand-built with <a href="https://astro.build">Astro</a> · rebuilt daily, last on {built}</span>
+  <span>Built with <a href="https://astro.build">Astro</a>, rebuilt daily (last on {built})</span>
 </footer>
 
 <style>
@@ -17,6 +17,5 @@ const built = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", ye
     gap: 8px 16px;
     padding-top: 24px;
     padding-bottom: 48px;
-    border-top: 1px dashed var(--border);
   }
 </style>

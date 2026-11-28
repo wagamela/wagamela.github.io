@@ -28,9 +28,7 @@ import { interests } from "../data/profile";
     border: 1px solid var(--border);
     border-radius: var(--radius);
     background: var(--surface);
-    box-shadow: var(--shadow);
     font-size: 0.9375rem;
-    transition: border-color 0.3s var(--ease-soft);
   }
 
   li::before {
@@ -38,13 +36,5 @@ import { interests } from "../data/profile";
     width: 8px;
     height: 8px;
     background: var(--l);
-    transition: transform 0.2s steps(2, end);
-  }
-
-  li:hover {
-    border-color: var(--accent);
-  }
-  li:hover::before {
-    transform: rotate(90deg) scale(1.25);
   }
 </style>
