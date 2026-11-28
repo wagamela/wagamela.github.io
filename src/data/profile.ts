@@ -71,6 +71,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "Orbit2048",
+    description:
+      "A portrait mobile puzzle game in Unity that puts a spin on 2048: rotate rings of tiles to merge them into a central vault.",
+    tags: ["Unity", "C#", "Game Development", "Mobile"],
+    status: "current",
+    details: [
+      "Orbit2048 is played on three rings around a vault. You drag a ring to rotate it, tiles drop toward the center when the slot below is free, and two matching tiles join into one. Tiles that pass the gold gate grow the vault, and the goal is to reach 2048.",
+      "It has a Classic mode with endless spins and a Daily mode with one puzzle a day that you have to solve within a set number of spins. The game rules live in plain C# with their own unit tests, separate from the Unity view.",
+    ],
+  },
+  {
     name: "Portfolio",
     description: "This site. A simple portfolio site built with Astro.",
     tags: ["Astro", "TypeScript", "CSS"],
