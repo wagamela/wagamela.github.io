@@ -1,7 +1,6 @@
 @import "@fontsource-variable/geist";
 @import "@fontsource-variable/geist-mono";
-@import "@fontsource/pixelify-sans/400.css";
-@import "@fontsource/pixelify-sans/600.css";
+@import "@fontsource/jersey-10/400.css";
 
 /* ---------- Colors ---------- */
 :root {
@@ -71,7 +70,7 @@
 :root {
   --font-sans: "Geist Variable", system-ui, sans-serif;
   --font-mono: "Geist Mono Variable", ui-monospace, monospace;
-  --font-pixel: "Pixelify Sans", var(--font-mono);
+  --font-pixel: "Jersey 10", var(--font-mono);
 }
 
 /* ---------- Base ---------- */
@@ -176,7 +175,7 @@ body::after {
   margin: 0 0 24px;
   font-family: var(--font-pixel);
   font-size: 1.75rem;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.2;
   letter-spacing: 0.04em;
 }

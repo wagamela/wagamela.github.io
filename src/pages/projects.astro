@@ -85,7 +85,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
   @media (min-width: 720px) {
     .frame {
-      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 28px;
       padding: 20px;
     }
@@ -125,18 +125,19 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 
   .shot {
     align-self: start;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     border: 1px solid var(--border);
     border-radius: var(--radius);
     background: var(--surface);
   }
 
+  /* Same box for every project; contain shows the whole screenshot, letterboxed on the surface color. */
   .shot img {
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
   }
 
   /* Empty slot: a faint checkerboard of graph cells, so it reads as "image goes here". */
@@ -155,7 +156,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     margin: 0 0 10px;
     font-family: var(--font-pixel);
     font-size: 1.375rem;
-    font-weight: 600;
+    font-weight: 400;
     line-height: 1.25;
     letter-spacing: 0.02em;
     text-wrap: balance;
