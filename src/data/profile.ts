@@ -54,7 +54,7 @@ export const experience: Experience[] = [
     role: "Software Development Intern",
     period: "Apr - July 2026 · 3 months",
     description:
-      "Three-month internship via Erasmus+ project. My first experience in a professional development environment.",
+      "Three-months internship via Erasmus+ project. My first experience in a professional development environment.",
   },
 ];
 
@@ -70,6 +70,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    name: "Orbit2048",
+    description:
+      "Orbit2048 is a mobile puzzle game that reimagines 2048 around three rotating rings, where every spin drops and merges tiles into a central vault.",
+    tags: ["Unity", "C#", "Game Development", "Mobile"],
+    status: "current",
+    image: "projects/orbit2048.png",
+    details: [
+      "Orbit2048 is a mobile puzzle game that puts the classic 2048 into orbit. Players spin three rotating rings around a central vault: tiles fall inward, equal tiles merge, and anything that passes the gold gate grows the vault toward 2048. Besides Classic, the game has a daily end-game puzzle, a relaxed Zen mode, daily streaks and a player profile. I designed and developed it solo in Unity, with a calm, tactile style built on soft 3D tiles and a starry night palette.",
+    ],
+  },
   {
     name: "Portfolio",
     description: "This site. A simple portfolio site built with Astro.",
@@ -89,7 +100,8 @@ export const projects: Project[] = [
     href: "https://wagamela.itch.io/whos-with-me",
     status: "past",
     image: "projects/whos-with-me.png",
-    imageAlt: "A blue and a red character facing each other under a green swirling portal",
+    imageAlt:
+      "A blue and a red character facing each other under a green swirling portal",
     details: [
       "Who's With Me is a game that players are trying to control two different characters that are in the same universe but not in the same reality.",
     ],
